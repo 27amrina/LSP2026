@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1772199031,
+        "nama": "Laptop Acer",
+        "foto": "https:\/\/laptopmedia.com\/wp-content\/uploads\/2023\/07\/acer-aspire-5-spin-14-a5sp14-51mtn-with-fingerprint-with-backlit-on-wallpaper-logo-steel-gray-01.tif-custom-scaled-e1689945884400.jpg",
+        "kategori": "Laptop",
+        "status": "Baik"
+    },
+    {
+        "id": 1772199049,
+        "nama": "PC Acer",
+        "foto": "https:\/\/asset-2.tstatic.net\/wartakota\/foto\/bank\/images\/PC-All-in-One-AIO-Acer-Aspire-C22-1700-1.jpg",
+        "kategori": "PC",
+        "status": "Baik"
+    }
+]
